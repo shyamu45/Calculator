@@ -1,0 +1,45 @@
+body
+{
+background-image:url('bg4.jpg');
+}
+#mymenu
+{
+background-color:rgba(0,0,0,0.5);
+color:white;
+text-align:center;
+}
+#mymenu ul li
+{
+padding:20px;
+display:inline-block;
+}
+#mymenu ul li:hover
+{
+background:blue;
+}
+#mydata
+{
+margin-top: 100px;
+}
+table
+{
+background-color:rgba(0,0,0,0.5);
+color:white;
+box-shadow:15px 15px 15px black;
+}
+.t1
+{
+border-radius:20px;
+}
+.b1
+{
+background:linear-gradient(red,blue);
+color:white;
+padding:10px;
+border-radius:20px 0px 20px 0px;
+}
+.b1:hover
+{
+background:linear-gradient(red,blue);
+border-radius:0px 20px 0px 20px;
+}
